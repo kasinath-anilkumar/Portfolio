@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@keyframes gridMove {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(70px);
+  }
+}
+
+.grid-animate {
+  animation: gridMove 20s linear infinite;
+}
